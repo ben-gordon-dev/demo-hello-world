@@ -54,4 +54,5 @@ def main():
     print(f"reconstructed == new: {apply_diff(baseline, diff_text) == new}")
 
 
-main()
+if __name__ == "__main__":
+    main()
